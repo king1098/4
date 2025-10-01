@@ -1,0 +1,13 @@
+---
+
+⚡ جاهز الآن:  
+- تفتح مجلد جديد باسم `trading-indicators-platform`.  
+- تلصق الملفات حسب هذا الهيكل.  
+- بعدين تعمل:  
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/USERNAME/trading-indicators-platform.git
+git push -u origin main

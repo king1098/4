@@ -1,0 +1,10 @@
+#!/bin/bash
+echo "🚀 Setting up Trading Indicators Platform..."
+
+cd backend
+npm install
+cd ../frontend
+npm install
+
+echo "✅ Setup completed! Run backend with: cd backend && npm run dev"
+echo "✅ And frontend with: cd frontend && npm start"

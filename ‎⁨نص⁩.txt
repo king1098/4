@@ -1,0 +1,31 @@
+trading-indicators-platform/
+│
+├── backend/
+│   ├── package.json
+│   ├── server.js
+│   ├── database.js
+│   ├── routes/
+│   │   ├── auth.js
+│   │   ├── indicators.js
+│   │   └── payments.js
+│   └── models/
+│       ├── User.js
+│       ├── Indicator.js
+│       └── Subscription.js
+│
+├── frontend/
+│   ├── package.json
+│   ├── public/
+│   │   └── index.html
+│   └── src/
+│       ├── App.js
+│       ├── index.js
+│       ├── pages/
+│       │   ├── Login.js
+│       │   ├── AdminDashboard.js
+│       │   └── IndicatorsList.js
+│       └── components/
+│           └── Navbar.js
+│
+├── setup.sh
+└── README.md

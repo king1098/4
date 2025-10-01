@@ -1,0 +1,31 @@
+import sqlite3 from "sqlite3";
+import { open } from "sqlite";
+
+export const db = await open({
+  filename: "./database.sqlite",
+  driver: sqlite3.Database
+});
+
+// إنشاء الجداول
+await db.exec(`
+CREATE TABLE IF NOT EXISTS users (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  email TEXT UNIQUE,
+  password TEXT,
+  is_admin BOOLEAN DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS indicators (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT,
+  code TEXT,
+  price REAL
+);
+
+CREATE TABLE IF NOT EXISTS subscriptions (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id INTEGER,
+  indicator_id INTEGER,
+  active BOOLEAN DEFAULT 1
+);
+`);
